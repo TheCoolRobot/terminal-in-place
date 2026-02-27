@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "terminal-conio"
+version = "0.1.0"
+description = "In-place terminal rendering for Python — a conio.h port with double-buffered dirty-cell rendering"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+
+authors = [
+  { name = "Your Name", email = "you@example.com" },
+]
+
+keywords = [
+  "terminal", "tui", "conio", "console", "ansi",
+  "rendering", "cursor", "ncurses", "cli",
+]
+
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Terminals",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/terminal-conio"
+Repository = "https://github.com/yourname/terminal-conio"
+Issues = "https://github.com/yourname/terminal-conio/issues"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "pytest-cov",
+  "hatch",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/terminal_conio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
